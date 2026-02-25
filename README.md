@@ -1,10 +1,10 @@
 # Figma Comment Counter
 
-# Figma Comment Counter
-
 This app counts comment mentions and hashtag combinations on Figma prototypes to track trends/issue frequency etc. 
 
-It was vibe coded using [Google AI Studio](https://ai.studio/). It's "good enough".
+It was vibe coded using [Google AI Studio](https://ai.studio/). It's just here to be "good enough" to do the job.
+
+Try it on [here on the Ustad devserver](https://devserver3.ustadmobile.com/commentcount-figma/).
 
 ## Run locally
 

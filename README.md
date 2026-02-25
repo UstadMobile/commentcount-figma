@@ -6,14 +6,16 @@ It was vibe coded using [Google AI Studio](https://ai.studio/). It's just here t
 
 Try it on [here on the Ustad devserver](https://devserver3.ustadmobile.com/commentcount-figma/).
 
-## Run locally
+Download plain HTML/Javascript from [releases](https://github.com/UstadMobile/commentcount-figma/)
+
+## Run locally from source
 
 ```
 npm install
 npm run dev
 ```
 
-## Deploy
+## Build html and JS
 ```
 npm install
 npm run build

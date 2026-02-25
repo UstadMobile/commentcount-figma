@@ -1,0 +1,5 @@
+{
+  "name": "Figma Comment Analyzer",
+  "description": "Analyze Figma comments for user mentions and hashtags combinations.",
+  "requestFramePermissions": []
+}
